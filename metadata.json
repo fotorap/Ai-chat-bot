@@ -1,0 +1,8 @@
+{
+  "name": "AI Creative Suite",
+  "description": "An AI-powered creative suite. Generate images and video, chat with an AI, get a tour of a landmark from a photo, and have real-time conversations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
